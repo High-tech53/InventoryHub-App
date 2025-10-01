@@ -1,0 +1,63 @@
+.inventory-list {
+  margin-top: 1rem;
+}
+
+.table-container {
+  overflow-x: auto;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 3rem;
+  color: #718096;
+  font-size: 1.1rem;
+}
+
+.low-stock-badge {
+  background-color: #fed7d7;
+  color: #c53030;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.7rem;
+  margin-left: 8px;
+  font-weight: 600;
+}
+
+.reorder-info {
+  font-size: 0.8rem;
+  color: #718096;
+  margin-top: 2px;
+}
+
+.inventory-summary {
+  margin-top: 1rem;
+  padding: 1rem;
+  background-color: #f7fafc;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.inventory-summary p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.inventory-summary strong {
+  margin: 0 5px;
+}
+
+@media (max-width: 768px) {
+  .table {
+    font-size: 0.8rem;
+  }
+  
+  .table th,
+  .table td {
+    padding: 8px 4px;
+  }
+  
+  .btn {
+    padding: 6px 12px;
+    font-size: 0.7rem;
+  }
+}

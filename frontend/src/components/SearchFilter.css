@@ -1,0 +1,39 @@
+.search-filter {
+  margin-bottom: 1rem;
+}
+
+.search-controls {
+  display: grid;
+  grid-template-columns: 2fr 1fr auto;
+  gap: 1rem;
+  align-items: end;
+}
+
+.clear-filters {
+  margin-bottom: 1rem;
+}
+
+.search-tips {
+  margin-top: 1rem;
+  padding: 0.75rem;
+  background-color: #ebf8ff;
+  border-radius: 5px;
+  border-left: 4px solid #4299e1;
+}
+
+.search-tips p {
+  margin: 0;
+  font-size: 0.8rem;
+  color: #2b6cb0;
+}
+
+@media (max-width: 768px) {
+  .search-controls {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+  
+  .clear-filters {
+    margin-bottom: 0;
+  }
+}
